@@ -1,6 +1,4 @@
-"""Simule des capteurs (un thread par capteur) qui envoient en UDP.
-Réglages par défaut dans config.py ; les options ci-dessous les écrasent pour cette exécution :
-  --sensors N   --interval S   --spike P   --duration S (0 = jusqu'à Entrée)"""
+
 import argparse
 import pickle
 import random

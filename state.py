@@ -9,19 +9,17 @@ class State:
         self.mode = mode
         self.workers = workers
         self.llm_on = llm_on
-        self.stop = False                # variable partagée d'arrêt
+        self.stop = False                
 
-        # Deux verrous : un pour les données, un pour le fichier de logs
         self.lock = threading.Lock()
         self.log_lock = threading.Lock()
 
-        # Données partagées
         self.total = {}
         self.daily = {}
         self.alerts = []
         self.daily_alerts = []
         self.llm_pending = []            # alertes à diagnostiquer
-        self.report_pending = None       # rapport à résumer
+        self.report_pending = None       
         self.last = []
 
         self.last_report = None
@@ -29,13 +27,11 @@ class State:
         self.report_start = time.time()
         self.t0 = time.time()
 
-        # Compteurs (métriques)
         self.m = {"received": 0, "processed": 0, "alerts": 0, "analysis_s": 0.0}
 
     def log(self, msg):
         line = f"[+{time.time() - self.t0:.1f}s] {msg}"
         print(line, flush=True)
-        # Un seul thread écrit dans le fichier à la fois
         with self.log_lock:
             with open(config.LOG_FILE, "a", encoding="utf-8") as f:
                 f.write(line + "\n")
@@ -67,11 +63,10 @@ class State:
 
     def answer(self, cmd, arg):
         """Répond à une commande de l'opérateur. Renvoie (ok, données)."""
-        n = 10                               # nombre d'éléments demandés
+        n = 10                             
         if isinstance(arg, int) and arg > 0:
             n = arg
 
-        # Le verrou protège toutes les données lues ci-dessous
         with self.lock:
             if cmd == "PING":
                 return True, "pong"

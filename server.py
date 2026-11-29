@@ -15,8 +15,6 @@ import config
 from network import notifier_loop, tcp_loop, udp_loop
 from state import State
 
-
-# ---------- 0. Options de la ligne de commande ----------
 def lire_options():
     p = argparse.ArgumentParser(description="Serveur SmartCity-Stream")
     p.add_argument("--mode", choices=["threads", "processes"],
@@ -28,7 +26,6 @@ def lire_options():
     p.add_argument("--llm-interval", type=int, help="secondes entre deux diagnostics d'alertes")
     a = p.parse_args()
 
-    # Les options écrasent les valeurs de config.py (les autres modules lisent config.xxx)
     if a.workers is not None:
         config.WORKERS = a.workers
     if a.work is not None:
@@ -42,7 +39,6 @@ def lire_options():
     return a
 
 
-# ---------- 1. Traitement par lots ----------
 def lire_un_lot(inq):
     """Prend jusqu'à BATCH_SIZE mesures. Renvoie (lot, fin) ; None dans la file = signal de fin."""
     lot = []
@@ -113,7 +109,6 @@ def batch_loop(state, inq, notifyq, pool):
             notifyq.put(("alert", alerte))
 
 
-# ---------- 2. Rapport périodique ----------
 def make_report(state, notifyq):
     # On récupère les données de la période, puis on remet tout à zéro
     with state.lock:
@@ -148,7 +143,6 @@ def report_loop(state, notifyq):
             make_report(state, notifyq)
 
 
-# ---------- 3. Analyse par le LLM (Gemini) ----------
 def llm_loop(state, notifyq):
     prochain_diagnostic = time.time() + config.LLM_ALERT_INTERVAL
 
@@ -157,7 +151,6 @@ def llm_loop(state, notifyq):
         rapport = None
         alertes = None
 
-        # 1) Un rapport à résumer ? Sinon, est-ce l'heure de diagnostiquer les alertes ?
         with state.lock:
             if state.report_pending is not None:
                 rapport = state.report_pending
@@ -171,7 +164,6 @@ def llm_loop(state, notifyq):
         if rapport is None and alertes is None:
             continue
 
-        # 2) Appel à Gemini (hors du verrou : il peut être long)
         try:
             if alertes is not None:
                 titre = f"Diagnostic de {len(alertes)} alertes"
@@ -190,25 +182,21 @@ def llm_loop(state, notifyq):
         notifyq.put(("analysis", message))
 
 
-# ---------- 4. Démarrage ----------
 def main():
     options = lire_options()
 
-    # --mode donné : pas de question. Sinon on demande, comme avant.
     mode = options.mode or input("Mode (threads / processes) [Entrée = " + config.MODE + "] : ").strip() or config.MODE
     if mode not in ("threads", "processes"):
         print("Mode inconnu")
         return
     workers = config.WORKERS or mp.cpu_count()
 
-    # Pool de processus OU pool de threads
     if mode == "processes":
         creer_pool = mp.Pool
     else:
         creer_pool = ThreadPoolExecutor
 
     with creer_pool(workers) as pool:
-        # Objets partagés entre les threads
         state = State(mode, workers, analysis.available())
         inq = queue.Queue()                  # mesures reçues des capteurs
         notifyq = queue.Queue()              # messages à envoyer aux opérateurs

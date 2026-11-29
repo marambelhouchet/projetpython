@@ -1,12 +1,9 @@
 import pickle
 import socket
 import threading
-
 import config
 import models
 from net_utils import recv_msg, send_msg
-
-
 def udp_loop(state, inq):
     """Reçoit les mesures des capteurs et les met dans la file inq."""
     sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
@@ -36,7 +33,6 @@ def notifier_loop(notifyq, subs, subs_lock):
     while True:
         kind, data = notifyq.get()
 
-        # On copie la liste des abonnés vite, puis on envoie hors du verrou
         with subs_lock:
             cibles = list(subs.items())
 
@@ -78,13 +74,13 @@ def dialoguer(conn, addr, state, subs, subs_lock, lock):
 
 def handle_operator(conn, addr, state, subs, subs_lock, sem):
     """Un thread par opérateur. Le sémaphore limite le nombre d'opérateurs servis."""
-    lock = threading.Lock()          # un seul envoi à la fois sur cette connexion
-    with sem:                        # attend ici s'il n'y a plus de place
+    lock = threading.Lock()         
+    with sem:                       
         state.log(f"opérateur connecté {addr}")
         try:
             dialoguer(conn, addr, state, subs, subs_lock, lock)
         except OSError:
-            pass                     # connexion coupée
+            pass                    
         except Exception as e:
             state.log(f"erreur opérateur {addr}: {e}")
         finally:

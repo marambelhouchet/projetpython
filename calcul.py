@@ -1,9 +1,5 @@
-"""Calcul rapide (sans LLM) : statistiques, détection des seuils, rapports.
-Fonctions au premier niveau du module pour être sérialisables (envoi aux processus)."""
 import config
 import models
-
-
 def heavy_compute(x, work):
     """Simule un calcul coûteux par mesure."""
     acc = x

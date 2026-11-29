@@ -1,6 +1,4 @@
-"""Console opérateur (TCP). S'abonne automatiquement : les ALERTES, RAPPORTS et ANALYSES arrivent en direct.
-Commandes : stats | alerts [n] | last [n] | report | analysis | metrics | ping | quit
-(Ne pas nommer ce fichier operator.py : il masquerait le module standard 'operator'.)"""
+
 import socket
 import threading
 
@@ -68,7 +66,7 @@ def main():
             arg = int(parts[1]) if len(parts) > 1 and parts[1].isdigit() else 10
             send_msg(sock, Requete(parts[0], arg))
             if parts[0].lower() == "quit":
-                t.join()                     # le serveur répond "bye" puis ferme
+                t.join()                   
                 break
     except (EOFError, KeyboardInterrupt, OSError):
         pass

@@ -1,10 +1,5 @@
-"""Analyse par LLM (Gemini). Rien à installer : on appelle l'API REST avec la bibliothèque standard.
 
-Le LLM reçoit des SYNTHÈSES (pas chaque mesure) et les interprète.
-Clé : ligne GEMINI_API_KEY=... du fichier .env (lu par config.py).
-Test de la clé et liste des modèles :   python analysis.py
-"""
-# Intégration Gemini : json et urllib servent uniquement à appeler l'API (hors cours)
+# Intégration Gemini : json et urllib servent uniquement à appeler l'API 
 import json
 import sys
 import threading
