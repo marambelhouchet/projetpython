@@ -1,14 +1,14 @@
-📊 Rapport SmartCity-Stream
-🕐 Période de 60 s · analyse en mode threads
+Rapport SmartCity-Stream
+Période de 60 s · analyse en mode threads
 
-⚠️ 699 mesures reçues, 18 alertes dont 12 critiques.
+699 mesures reçues, 18 alertes dont 12 critiques.
 
-🌫️ CO₂                  116 mesures · moyenne 731.4 · de 478.0 à 1519.2
-🔊 Bruit                117 mesures · moyenne 67.1 · de 51.0 à 134.3
-😷 Particules PM2.5     119 mesures · moyenne 29.7 · de 14.1 à 73.4
-🌡️ Température          114 mesures · moyenne 28.4 · de 18.1 à 59.2
-🚗 Trafic               116 mesures · moyenne 73.4 · de 32.0 à 187.2
-💧 Niveau d'eau         117 mesures · moyenne 2.5 · de 1.5 à 5.4
+CO₂                  116 mesures · moyenne 731.4 · de 478.0 à 1519.2
+Bruit                117 mesures · moyenne 67.1 · de 51.0 à 134.3
+Particules PM2.5     119 mesures · moyenne 29.7 · de 14.1 à 73.4
+Température          114 mesures · moyenne 28.4 · de 18.1 à 59.2
+Trafic               116 mesures · moyenne 73.4 · de 32.0 à 187.2
+Niveau d'eau         117 mesures · moyenne 2.5 · de 1.5 à 5.4
 
 🔴 Détail des alertes :
    • Bruit : 5 alertes (pic 134.3, seuil 85.0)
@@ -19,16 +19,16 @@
    • Particules PM2.5 : 2 alertes (pic 73.4, seuil 50.0)
    Capteurs les plus en alerte : NOIS-0009 (3), TEMP-0000 (2), CO2-0001 (2)
 
-📊 Rapport SmartCity-Stream
-🕐 Période de 60 s · analyse en mode threads
+Rapport SmartCity-Stream
+Période de 60 s · analyse en mode threads
 
-⚠️ 726 mesures reçues, 29 alertes dont 15 critiques.
+726 mesures reçues, 29 alertes dont 15 critiques.
 
-🌫️ CO₂                  122 mesures · moyenne 754.9 · de 463.6 à 1712.9
-🔊 Bruit                121 mesures · moyenne 67.3 · de 51.2 à 125.3
-😷 Particules PM2.5     120 mesures · moyenne 31.9 · de 14.3 à 71.0
-🌡️ Température          120 mesures · moyenne 29.4 · de 18.0 à 57.1
-🚗 Trafic               123 mesures · moyenne 75.4 · de 30.2 à 204.1
+CO₂                  122 mesures · moyenne 754.9 · de 463.6 à 1712.9
+Bruit                121 mesures · moyenne 67.3 · de 51.2 à 125.3
+Particules PM2.5     120 mesures · moyenne 31.9 · de 14.3 à 71.0
+Température          120 mesures · moyenne 29.4 · de 18.0 à 57.1
+Trafic               123 mesures · moyenne 75.4 · de 30.2 à 204.1
 💧 Niveau d'eau         120 mesures · moyenne 2.6 · de 1.5 à 6.3
 
 🔴 Détail des alertes :

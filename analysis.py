@@ -1,5 +1,3 @@
-
-# Intégration Gemini : json et urllib servent uniquement à appeler l'API 
 import json
 import sys
 import threading
@@ -22,13 +20,11 @@ def available():
     return config.LLM_ON and config.GEMINI_API_KEY != ""
 
 
-# ---------- appel à Gemini ----------
 _lock = threading.Lock()
 _dernier_appel = 0.0
 
 
 def _attendre():
-    """Espace les appels (le palier gratuit limite le nombre de requêtes par minute)."""
     global _dernier_appel
     with _lock:
         pause = _dernier_appel + config.LLM_MIN_INTERVAL - time.time()
@@ -65,7 +61,6 @@ def generate(prompt, consigne=CONSIGNE):
         raise LLMError("réponse vide ou bloquée")
 
 
-# ---------- les 2 analyses ----------
 def diagnose_alerts(alertes):
     """Diagnostic d'un groupe d'alertes (une ligne de synthèse par type de capteur)."""
     lignes = []

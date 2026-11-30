@@ -39,7 +39,6 @@ def show(rep):
 
 
 def receiver(sock):
-    """Thread qui affiche tout ce que le serveur envoie (réponses ET alertes poussées)."""
     global stop
     try:
         while True:

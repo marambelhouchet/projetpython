@@ -62,9 +62,8 @@ def les_plus_frequents(valeurs):
     return [(v, comptes[v]) for v in ordre]
 
 
-# ---------- rapport lisible ----------
-ICONES = {"temperature": "🌡️", "co2": "🌫️", "pm25": "😷", "noise": "🔊",
-          "traffic": "🚗", "water_level": "💧"}
+ICONES = {"temperature": "", "co2": "", "pm25": "", "noise": "",
+          "traffic": "", "water_level": ""}
 NOMS = {"temperature": "Température", "co2": "CO₂", "pm25": "Particules PM2.5",
         "noise": "Bruit", "traffic": "Trafic", "water_level": "Niveau d'eau"}
 
@@ -75,22 +74,22 @@ def _pluriel(n, mot):
 
 def format_report(daily, alerts, duree, mode):
     """Rapport lisible. daily = {type: {count, sum, min, max}}, alerts = liste d'AlerteUrbaine."""
-    out = ["📊 Rapport SmartCity-Stream",
-           f"🕐 Période de {duree:.0f} s · analyse en mode {mode}", ""]
+    out = [" Rapport SmartCity-Stream",
+           f" Période de {duree:.0f} s · analyse en mode {mode}", ""]
 
     total = 0
     for s in daily.values():
         total += s["count"]
     if total == 0:
-        out.append("😴 Rien à signaler : aucune mesure reçue sur cette période.")
+        out.append(" Rien à signaler : aucune mesure reçue sur cette période.")
         out.append("   Vérifie que les capteurs (sensor_simulator.py) sont bien lancés.")
         return "\n".join(out)
 
     crit = [a for a in alerts if a.niveau == "CRITIQUE"]
     if not alerts:
-        out.append(f"✅ Tout est calme : {_pluriel(total, 'mesure')} reçue{'s' if total > 1 else ''}, aucune alerte.")
+        out.append(f"Tout est calme : {_pluriel(total, 'mesure')} reçue{'s' if total > 1 else ''}, aucune alerte.")
     else:
-        out.append(f"⚠️ {_pluriel(total, 'mesure')} reçue{'s' if total > 1 else ''}, "
+        out.append(f" {_pluriel(total, 'mesure')} reçue{'s' if total > 1 else ''}, "
                    f"{_pluriel(len(alerts), 'alerte')} dont {_pluriel(len(crit), 'critique')}.")
     out.append("")
 
@@ -99,7 +98,7 @@ def format_report(daily, alerts, duree, mode):
                    f"moyenne {s['sum'] / s['count']:.1f} · de {s['min']:.1f} à {s['max']:.1f}")
 
     if alerts:
-        out += ["", "🔴 Détail des alertes :"]
+        out += ["", " Détail des alertes :"]
         for t, n in les_plus_frequents([a.type for a in alerts]):
             groupe = [a for a in alerts if a.type == t]
             pic = max(a.valeur for a in groupe)

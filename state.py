@@ -62,7 +62,6 @@ class State:
         }
 
     def answer(self, cmd, arg):
-        """Répond à une commande de l'opérateur. Renvoie (ok, données)."""
         n = 10                             
         if isinstance(arg, int) and arg > 0:
             n = arg

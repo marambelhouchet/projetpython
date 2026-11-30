@@ -1,7 +1,4 @@
-"""Serveur SmartCity-Stream. Lancer : python server.py  (Entrée pour arrêter).
-Options (écrasent config.py pour cette exécution) :
-  --mode threads|processes   --workers N   --work N
-  --report-interval S        --no-llm      --llm-interval S"""
+
 import argparse
 import multiprocessing as mp
 import queue
@@ -40,16 +37,15 @@ def lire_options():
 
 
 def lire_un_lot(inq):
-    """Prend jusqu'à BATCH_SIZE mesures. Renvoie (lot, fin) ; None dans la file = signal de fin."""
     lot = []
     attendu = False
-    mesure = inq.get()                       # bloque jusqu'à la première mesure
+    mesure = inq.get()                      
     while mesure is not None:
         lot.append(mesure)
         if len(lot) == config.BATCH_SIZE:
             return lot, False
         if inq.empty() and not attendu:
-            time.sleep(config.BATCH_TIMEOUT)  # on laisse le lot se remplir, une seule fois
+            time.sleep(config.BATCH_TIMEOUT)  
             attendu = True
         if inq.empty():
             return lot, False
@@ -68,7 +64,6 @@ def decouper(lot, nb_workers):
 
 
 def fusionner(state, results, nb_mesures, duree):
-    """Ajoute les résultats des workers dans l'état partagé. Renvoie les nouvelles alertes."""
     new_alerts = []
     with state.lock:
         for stats, alertes in results:
@@ -77,7 +72,7 @@ def fusionner(state, results, nb_mesures, duree):
             new_alerts.extend(alertes)
 
         state.alerts.extend(new_alerts)
-        del state.alerts[:-200]              # on garde les 200 dernières
+        del state.alerts[:-200]             
         state.daily_alerts.extend(new_alerts)
         if state.llm_on:
             state.llm_pending.extend(new_alerts)
@@ -110,7 +105,6 @@ def batch_loop(state, inq, notifyq, pool):
 
 
 def make_report(state, notifyq):
-    # On récupère les données de la période, puis on remet tout à zéro
     with state.lock:
         daily = state.daily
         alerts = state.daily_alerts
@@ -129,7 +123,6 @@ def make_report(state, notifyq):
 
     with state.lock:
         state.last_report = texte
-        # On demande un résumé à Gemini seulement s'il y a des alertes
         if state.llm_on and alerts:
             state.report_pending = texte
     state.log(f"rapport ajouté au fichier {config.REPORT_FILE}")
@@ -198,9 +191,9 @@ def main():
 
     with creer_pool(workers) as pool:
         state = State(mode, workers, analysis.available())
-        inq = queue.Queue()                  # mesures reçues des capteurs
-        notifyq = queue.Queue()              # messages à envoyer aux opérateurs
-        subs = {}                            # opérateurs abonnés
+        inq = queue.Queue()                  
+        notifyq = queue.Queue()            
+        subs = {}                           
         subs_lock = threading.Lock()
 
         batch = threading.Thread(target=batch_loop, args=(state, inq, notifyq, pool), daemon=True)
@@ -223,10 +216,10 @@ def main():
 
         input("Appuyez sur Entrée pour arrêter le serveur.\n")
         state.log("arrêt du serveur...")
-        state.stop = True                    # dit aux threads de s'arrêter
-        inq.put(None)                        # signal de fin pour le traitement par lots
-        batch.join()                         # attend le dernier lot
-        make_report(state, notifyq)          # dernier rapport
+        state.stop = True                    
+        inq.put(None)                       
+        batch.join()                       
+        make_report(state, notifyq)       
 
 
 if __name__ == "__main__":
