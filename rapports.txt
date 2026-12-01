@@ -1,546 +1,398 @@
-Rapport SmartCity-Stream
-Période de 60 s · analyse en mode threads
+ Rapport SmartCity-Stream
+ Période de 60 s · analyse en mode threads
 
-699 mesures reçues, 18 alertes dont 12 critiques.
+ 637 mesures reçues, 22 alertes dont 13 critiques.
 
-CO₂                  116 mesures · moyenne 731.4 · de 478.0 à 1519.2
-Bruit                117 mesures · moyenne 67.1 · de 51.0 à 134.3
-Particules PM2.5     119 mesures · moyenne 29.7 · de 14.1 à 73.4
-Température          114 mesures · moyenne 28.4 · de 18.1 à 59.2
-Trafic               116 mesures · moyenne 73.4 · de 32.0 à 187.2
-Niveau d'eau         117 mesures · moyenne 2.5 · de 1.5 à 5.4
+ CO₂                  105 mesures · moyenne 717.5 · de 464.8 à 1406.1
+ Bruit                106 mesures · moyenne 66.4 · de 51.6 à 116.5
+ Particules PM2.5     105 mesures · moyenne 31.5 · de 14.0 à 67.4
+ Température          109 mesures · moyenne 29.6 · de 18.3 à 73.3
+ Trafic               105 mesures · moyenne 72.4 · de 31.2 à 199.2
+ Niveau d'eau         107 mesures · moyenne 2.7 · de 1.5 à 5.9
 
-🔴 Détail des alertes :
-   • Bruit : 5 alertes (pic 134.3, seuil 85.0)
-   • CO₂ : 3 alertes (pic 1519.2, seuil 1000.0)
-   • Trafic : 3 alertes (pic 187.2, seuil 120.0)
-   • Niveau d'eau : 3 alertes (pic 5.4, seuil 4.0)
-   • Température : 2 alertes (pic 59.2, seuil 40.0)
-   • Particules PM2.5 : 2 alertes (pic 73.4, seuil 50.0)
-   Capteurs les plus en alerte : NOIS-0009 (3), TEMP-0000 (2), CO2-0001 (2)
+ Détail des alertes :
+   • Niveau d'eau : 6 alertes (pic 5.9, seuil 4.0)
+   • Température : 5 alertes (pic 73.3, seuil 40.0)
+   • Particules PM2.5 : 4 alertes (pic 67.4, seuil 50.0)
+   • Trafic : 3 alertes (pic 199.2, seuil 120.0)
+   • Bruit : 3 alertes (pic 116.5, seuil 85.0)
+   • CO₂ : 1 alerte (pic 1406.1, seuil 1000.0)
+   Capteurs les plus en alerte : WATE-0011 (5), TEMP-0006 (3), TRAF-0010 (3)
 
-Rapport SmartCity-Stream
-Période de 60 s · analyse en mode threads
+ Rapport SmartCity-Stream
+ Période de 60 s · analyse en mode threads
 
-726 mesures reçues, 29 alertes dont 15 critiques.
+ 708 mesures reçues, 30 alertes dont 17 critiques.
 
-CO₂                  122 mesures · moyenne 754.9 · de 463.6 à 1712.9
-Bruit                121 mesures · moyenne 67.3 · de 51.2 à 125.3
-Particules PM2.5     120 mesures · moyenne 31.9 · de 14.3 à 71.0
-Température          120 mesures · moyenne 29.4 · de 18.0 à 57.1
-Trafic               123 mesures · moyenne 75.4 · de 30.2 à 204.1
-💧 Niveau d'eau         120 mesures · moyenne 2.6 · de 1.5 à 6.3
+ CO₂                  119 mesures · moyenne 725.8 · de 469.6 à 1758.7
+ Bruit                116 mesures · moyenne 69.4 · de 51.4 à 138.6
+ Particules PM2.5     119 mesures · moyenne 30.6 · de 14.2 à 74.9
+ Température          117 mesures · moyenne 29.2 · de 18.1 à 58.7
+ Trafic               119 mesures · moyenne 73.4 · de 30.4 à 201.7
+ Niveau d'eau         118 mesures · moyenne 2.6 · de 1.5 à 4.7
 
-🔴 Détail des alertes :
-   • Particules PM2.5 : 7 alertes (pic 71.0, seuil 50.0)
-   • Bruit : 6 alertes (pic 125.3, seuil 85.0)
-   • CO₂ : 6 alertes (pic 1712.9, seuil 1000.0)
-   • Trafic : 4 alertes (pic 204.1, seuil 120.0)
-   • Température : 4 alertes (pic 57.1, seuil 40.0)
-   • Niveau d'eau : 2 alertes (pic 6.3, seuil 4.0)
-   Capteurs les plus en alerte : NOIS-0009 (5), PM25-0002 (4), CO2-0001 (4)
-
-📊 Rapport SmartCity-Stream
-🕐 Période de 60 s · analyse en mode threads
-
-⚠️ 706 mesures reçues, 23 alertes dont 14 critiques.
-
-🌫️ CO₂                  117 mesures · moyenne 723.9 · de 470.8 à 1506.6
-🔊 Bruit                117 mesures · moyenne 68.5 · de 51.1 à 118.4
-😷 Particules PM2.5     119 mesures · moyenne 31.7 · de 14.5 à 80.2
-🌡️ Température          116 mesures · moyenne 28.3 · de 18.2 à 63.6
-🚗 Trafic               118 mesures · moyenne 72.6 · de 30.6 à 161.7
-💧 Niveau d'eau         119 mesures · moyenne 2.6 · de 1.5 à 5.2
-
-🔴 Détail des alertes :
-   • Bruit : 6 alertes (pic 118.4, seuil 85.0)
-   • Niveau d'eau : 6 alertes (pic 5.2, seuil 4.0)
-   • Particules PM2.5 : 4 alertes (pic 80.2, seuil 50.0)
-   • Température : 3 alertes (pic 63.6, seuil 40.0)
-   • CO₂ : 2 alertes (pic 1506.6, seuil 1000.0)
-   • Trafic : 2 alertes (pic 161.7, seuil 120.0)
-   Capteurs les plus en alerte : NOIS-0009 (5), WATE-0011 (3), WATE-0005 (3)
-
-📊 Rapport SmartCity-Stream
-🕐 Période de 60 s · analyse en mode threads
-
-⚠️ 723 mesures reçues, 24 alertes dont 13 critiques.
-
-🌫️ CO₂                  121 mesures · moyenne 720.3 · de 462.4 à 1476.9
-🔊 Bruit                120 mesures · moyenne 66.1 · de 51.1 à 122.4
-😷 Particules PM2.5     122 mesures · moyenne 31.3 · de 14.0 à 71.8
-🌡️ Température          121 mesures · moyenne 28.9 · de 18.4 à 58.7
-🚗 Trafic               117 mesures · moyenne 71.4 · de 30.8 à 155.8
-💧 Niveau d'eau         122 mesures · moyenne 2.7 · de 1.5 à 6.2
-
-🔴 Détail des alertes :
-   • Niveau d'eau : 6 alertes (pic 6.2, seuil 4.0)
-   • Température : 4 alertes (pic 58.7, seuil 40.0)
-   • Trafic : 4 alertes (pic 155.8, seuil 120.0)
-   • CO₂ : 4 alertes (pic 1476.9, seuil 1000.0)
-   • Bruit : 3 alertes (pic 122.4, seuil 85.0)
-   • Particules PM2.5 : 3 alertes (pic 71.8, seuil 50.0)
-   Capteurs les plus en alerte : WATE-0011 (4), TEMP-0006 (3), TRAF-0004 (3)
-
-📊 Rapport SmartCity-Stream
-🕐 Période de 60 s · analyse en mode threads
-
-⚠️ 707 mesures reçues, 25 alertes dont 14 critiques.
-
-🌫️ CO₂                  120 mesures · moyenne 724.4 · de 460.0 à 1641.4
-🔊 Bruit                116 mesures · moyenne 65.8 · de 51.1 à 140.7
-😷 Particules PM2.5     118 mesures · moyenne 31.7 · de 14.1 à 83.6
-🌡️ Température          115 mesures · moyenne 28.4 · de 18.1 à 62.3
-🚗 Trafic               120 mesures · moyenne 74.3 · de 30.4 à 202.7
-💧 Niveau d'eau         118 mesures · moyenne 2.7 · de 1.5 à 5.7
-
-🔴 Détail des alertes :
-   • Niveau d'eau : 7 alertes (pic 5.7, seuil 4.0)
-   • Trafic : 5 alertes (pic 202.7, seuil 120.0)
-   • CO₂ : 5 alertes (pic 1641.4, seuil 1000.0)
-   • Température : 3 alertes (pic 62.3, seuil 40.0)
-   • Bruit : 3 alertes (pic 140.7, seuil 85.0)
-   • Particules PM2.5 : 2 alertes (pic 83.6, seuil 50.0)
-   Capteurs les plus en alerte : WATE-0011 (4), TEMP-0000 (3), TRAF-0010 (3)
-
-📊 Rapport SmartCity-Stream
-🕐 Période de 60 s · analyse en mode threads
-
-⚠️ 715 mesures reçues, 22 alertes dont 12 critiques.
-
-🌫️ CO₂                  119 mesures · moyenne 715.3 · de 460.0 à 1324.2
-🔊 Bruit                121 mesures · moyenne 67.6 · de 51.0 à 134.0
-😷 Particules PM2.5     119 mesures · moyenne 32.6 · de 14.0 à 81.7
-🌡️ Température          119 mesures · moyenne 27.9 · de 18.0 à 56.1
-🚗 Trafic               119 mesures · moyenne 67.3 · de 30.2 à 150.2
-💧 Niveau d'eau         118 mesures · moyenne 2.6 · de 1.5 à 6.0
-
-🔴 Détail des alertes :
-   • Bruit : 6 alertes (pic 134.0, seuil 85.0)
-   • Température : 5 alertes (pic 56.1, seuil 40.0)
-   • Particules PM2.5 : 5 alertes (pic 81.7, seuil 50.0)
-   • Trafic : 2 alertes (pic 150.2, seuil 120.0)
-   • Niveau d'eau : 2 alertes (pic 6.0, seuil 4.0)
-   • CO₂ : 2 alertes (pic 1324.2, seuil 1000.0)
-   Capteurs les plus en alerte : NOIS-0009 (4), PM25-0008 (3), TEMP-0006 (3)
-
-📊 Rapport SmartCity-Stream
-🕐 Période de 60 s · analyse en mode threads
-
-⚠️ 721 mesures reçues, 28 alertes dont 17 critiques.
-
-🌫️ CO₂                  120 mesures · moyenne 713.8 · de 461.2 à 1559.9
-🔊 Bruit                121 mesures · moyenne 68.4 · de 51.0 à 140.5
-😷 Particules PM2.5     120 mesures · moyenne 31.0 · de 14.2 à 88.6
-🌡️ Température          118 mesures · moyenne 29.9 · de 18.1 à 68.2
-🚗 Trafic               121 mesures · moyenne 73.8 · de 31.0 à 176.6
-💧 Niveau d'eau         121 mesures · moyenne 2.6 · de 1.6 à 4.7
-
-🔴 Détail des alertes :
-   • Bruit : 9 alertes (pic 140.5, seuil 85.0)
-   • Température : 5 alertes (pic 68.2, seuil 40.0)
-   • Particules PM2.5 : 5 alertes (pic 88.6, seuil 50.0)
-   • CO₂ : 4 alertes (pic 1559.9, seuil 1000.0)
-   • Trafic : 3 alertes (pic 176.6, seuil 120.0)
+ Détail des alertes :
+   • Bruit : 8 alertes (pic 138.6, seuil 85.0)
+   • Température : 7 alertes (pic 58.7, seuil 40.0)
+   • CO₂ : 6 alertes (pic 1758.7, seuil 1000.0)
+   • Particules PM2.5 : 4 alertes (pic 74.9, seuil 50.0)
+   • Trafic : 3 alertes (pic 201.7, seuil 120.0)
    • Niveau d'eau : 2 alertes (pic 4.7, seuil 4.0)
-   Capteurs les plus en alerte : NOIS-0009 (7), TEMP-0006 (3), PM25-0008 (3)
+   Capteurs les plus en alerte : TEMP-0006 (5), NOIS-0003 (5), CO2-0007 (4)
 
-📊 Rapport SmartCity-Stream
-🕐 Période de 60 s · analyse en mode threads
+ Rapport SmartCity-Stream
+ Période de 60 s · analyse en mode threads
 
-⚠️ 713 mesures reçues, 24 alertes dont 14 critiques.
+ 722 mesures reçues, 31 alertes dont 18 critiques.
 
-🌫️ CO₂                  119 mesures · moyenne 730.6 · de 460.0 à 1828.2
-🔊 Bruit                117 mesures · moyenne 69.7 · de 51.4 à 133.4
-😷 Particules PM2.5     119 mesures · moyenne 30.2 · de 14.1 à 87.8
-🌡️ Température          118 mesures · moyenne 28.2 · de 18.0 à 60.1
-🚗 Trafic               120 mesures · moyenne 72.4 · de 30.0 à 174.6
-💧 Niveau d'eau         120 mesures · moyenne 2.6 · de 1.5 à 5.4
+ CO₂                  121 mesures · moyenne 712.3 · de 460.0 à 1381.3
+ Bruit                120 mesures · moyenne 67.7 · de 51.2 à 148.7
+ Particules PM2.5     119 mesures · moyenne 31.3 · de 14.1 à 73.6
+ Température          120 mesures · moyenne 28.5 · de 18.1 à 57.5
+ Trafic               121 mesures · moyenne 72.8 · de 30.0 à 184.3
+ Niveau d'eau         121 mesures · moyenne 2.6 · de 1.5 à 5.9
 
-🔴 Détail des alertes :
-   • Bruit : 9 alertes (pic 133.4, seuil 85.0)
-   • Particules PM2.5 : 4 alertes (pic 87.8, seuil 50.0)
-   • Niveau d'eau : 3 alertes (pic 5.4, seuil 4.0)
-   • CO₂ : 3 alertes (pic 1828.2, seuil 1000.0)
-   • Trafic : 3 alertes (pic 174.6, seuil 120.0)
-   • Température : 2 alertes (pic 60.1, seuil 40.0)
-   Capteurs les plus en alerte : NOIS-0003 (5), NOIS-0009 (4), WATE-0005 (2)
+ Détail des alertes :
+   • CO₂ : 8 alertes (pic 1381.3, seuil 1000.0)
+   • Bruit : 8 alertes (pic 148.7, seuil 85.0)
+   • Trafic : 5 alertes (pic 184.3, seuil 120.0)
+   • Niveau d'eau : 4 alertes (pic 5.9, seuil 4.0)
+   • Particules PM2.5 : 3 alertes (pic 73.6, seuil 50.0)
+   • Température : 3 alertes (pic 57.5, seuil 40.0)
+   Capteurs les plus en alerte : CO2-0001 (5), WATE-0005 (4), TRAF-0004 (4)
 
-📊 Rapport SmartCity-Stream
-🕐 Période de 60 s · analyse en mode threads
+ Rapport SmartCity-Stream
+ Période de 60 s · analyse en mode threads
 
-⚠️ 727 mesures reçues, 23 alertes dont 12 critiques.
+ 721 mesures reçues, 26 alertes dont 15 critiques.
 
-🌫️ CO₂                  121 mesures · moyenne 723.6 · de 467.2 à 1360.3
-🔊 Bruit                121 mesures · moyenne 67.2 · de 51.2 à 152.5
-😷 Particules PM2.5     121 mesures · moyenne 31.5 · de 14.6 à 74.2
-🌡️ Température          121 mesures · moyenne 28.9 · de 18.4 à 68.0
-🚗 Trafic               119 mesures · moyenne 69.6 · de 30.2 à 173.6
-💧 Niveau d'eau         124 mesures · moyenne 2.6 · de 1.5 à 5.0
+ CO₂                  121 mesures · moyenne 711.5 · de 461.2 à 1724.1
+ Bruit                122 mesures · moyenne 69.2 · de 51.0 à 144.3
+ Particules PM2.5     120 mesures · moyenne 30.9 · de 14.0 à 83.9
+ Température          121 mesures · moyenne 28.5 · de 18.2 à 59.7
+ Trafic               118 mesures · moyenne 71.4 · de 30.2 à 164.5
+ Niveau d'eau         119 mesures · moyenne 2.7 · de 1.5 à 5.6
 
-🔴 Détail des alertes :
-   • Particules PM2.5 : 6 alertes (pic 74.2, seuil 50.0)
-   • CO₂ : 5 alertes (pic 1360.3, seuil 1000.0)
-   • Bruit : 4 alertes (pic 152.5, seuil 85.0)
-   • Température : 3 alertes (pic 68.0, seuil 40.0)
-   • Trafic : 3 alertes (pic 173.6, seuil 120.0)
+ Détail des alertes :
+   • Bruit : 11 alertes (pic 144.3, seuil 85.0)
+   • Température : 4 alertes (pic 59.7, seuil 40.0)
+   • Niveau d'eau : 4 alertes (pic 5.6, seuil 4.0)
+   • Trafic : 3 alertes (pic 164.5, seuil 120.0)
+   • Particules PM2.5 : 3 alertes (pic 83.9, seuil 50.0)
+   • CO₂ : 1 alerte (pic 1724.1, seuil 1000.0)
+   Capteurs les plus en alerte : NOIS-0009 (7), NOIS-0003 (4), WATE-0011 (4)
+
+ Rapport SmartCity-Stream
+ Période de 60 s · analyse en mode threads
+
+ 709 mesures reçues, 22 alertes dont 13 critiques.
+
+ CO₂                  118 mesures · moyenne 747.6 · de 461.2 à 1747.2
+ Bruit                118 mesures · moyenne 65.9 · de 51.3 à 123.3
+ Particules PM2.5     118 mesures · moyenne 31.2 · de 14.1 à 60.6
+ Température          116 mesures · moyenne 30.3 · de 18.1 à 70.7
+ Trafic               119 mesures · moyenne 74.6 · de 31.2 à 147.0
+ Niveau d'eau         120 mesures · moyenne 2.6 · de 1.5 à 5.5
+
+ Détail des alertes :
+   • CO₂ : 6 alertes (pic 1747.2, seuil 1000.0)
+   • Température : 5 alertes (pic 70.7, seuil 40.0)
+   • Bruit : 4 alertes (pic 123.3, seuil 85.0)
+   • Niveau d'eau : 3 alertes (pic 5.5, seuil 4.0)
+   • Particules PM2.5 : 2 alertes (pic 60.6, seuil 50.0)
+   • Trafic : 2 alertes (pic 147.0, seuil 120.0)
+   Capteurs les plus en alerte : CO2-0007 (5), TEMP-0006 (4), NOIS-0009 (3)
+
+ Rapport SmartCity-Stream
+ Période de 60 s · analyse en mode threads
+
+ 715 mesures reçues, 31 alertes dont 22 critiques.
+
+ CO₂                  117 mesures · moyenne 703.6 · de 460.0 à 1648.9
+ Bruit                120 mesures · moyenne 70.6 · de 51.7 à 151.1
+ Particules PM2.5     118 mesures · moyenne 30.7 · de 14.3 à 75.9
+ Température          121 mesures · moyenne 28.5 · de 18.0 à 57.3
+ Trafic               118 mesures · moyenne 70.3 · de 31.4 à 169.8
+ Niveau d'eau         121 mesures · moyenne 2.5 · de 1.6 à 5.1
+
+ Détail des alertes :
+   • Bruit : 12 alertes (pic 151.1, seuil 85.0)
+   • Température : 5 alertes (pic 57.3, seuil 40.0)
+   • Particules PM2.5 : 5 alertes (pic 75.9, seuil 50.0)
+   • Trafic : 4 alertes (pic 169.8, seuil 120.0)
+   • CO₂ : 3 alertes (pic 1648.9, seuil 1000.0)
+   • Niveau d'eau : 2 alertes (pic 5.1, seuil 4.0)
+   Capteurs les plus en alerte : NOIS-0009 (8), TEMP-0000 (4), NOIS-0003 (4)
+
+ Rapport SmartCity-Stream
+ Période de 60 s · analyse en mode threads
+
+ 720 mesures reçues, 24 alertes dont 16 critiques.
+
+ CO₂                  121 mesures · moyenne 727.8 · de 460.0 à 1659.0
+ Bruit                118 mesures · moyenne 68.1 · de 51.1 à 136.1
+ Particules PM2.5     120 mesures · moyenne 31.2 · de 14.0 à 82.0
+ Température          121 mesures · moyenne 29.1 · de 18.5 à 57.4
+ Trafic               120 mesures · moyenne 71.0 · de 30.4 à 200.2
+ Niveau d'eau         120 mesures · moyenne 2.6 · de 1.5 à 5.5
+
+ Détail des alertes :
+   • Bruit : 7 alertes (pic 136.1, seuil 85.0)
+   • CO₂ : 5 alertes (pic 1659.0, seuil 1000.0)
+   • Trafic : 4 alertes (pic 200.2, seuil 120.0)
+   • Particules PM2.5 : 4 alertes (pic 82.0, seuil 50.0)
+   • Niveau d'eau : 3 alertes (pic 5.5, seuil 4.0)
+   • Température : 1 alerte (pic 57.4, seuil 40.0)
+   Capteurs les plus en alerte : CO2-0007 (4), NOIS-0009 (4), NOIS-0003 (3)
+
+ Rapport SmartCity-Stream
+ Période de 60 s · analyse en mode threads
+
+ 719 mesures reçues, 24 alertes dont 14 critiques.
+
+ CO₂                  119 mesures · moyenne 736.0 · de 461.2 à 1355.1
+ Bruit                120 mesures · moyenne 68.2 · de 51.0 à 139.1
+ Particules PM2.5     119 mesures · moyenne 33.5 · de 15.5 à 79.5
+ Température          119 mesures · moyenne 30.1 · de 18.1 à 61.2
+ Trafic               119 mesures · moyenne 73.0 · de 30.8 à 187.6
+ Niveau d'eau         123 mesures · moyenne 2.5 · de 1.5 à 5.6
+
+ Détail des alertes :
+   • Température : 6 alertes (pic 61.2, seuil 40.0)
+   • Bruit : 6 alertes (pic 139.1, seuil 85.0)
+   • Particules PM2.5 : 4 alertes (pic 79.5, seuil 50.0)
+   • Trafic : 4 alertes (pic 187.6, seuil 120.0)
+   • Niveau d'eau : 2 alertes (pic 5.6, seuil 4.0)
+   • CO₂ : 2 alertes (pic 1355.1, seuil 1000.0)
+   Capteurs les plus en alerte : TEMP-0006 (4), NOIS-0003 (4), CO2-0007 (2)
+
+ Rapport SmartCity-Stream
+ Période de 60 s · analyse en mode threads
+
+ 717 mesures reçues, 14 alertes dont 7 critiques.
+
+ CO₂                  120 mesures · moyenne 729.2 · de 462.4 à 1258.1
+ Bruit                121 mesures · moyenne 65.6 · de 51.6 à 109.7
+ Particules PM2.5     119 mesures · moyenne 31.1 · de 14.0 à 90.2
+ Température          118 mesures · moyenne 28.6 · de 18.1 à 59.8
+ Trafic               119 mesures · moyenne 69.1 · de 30.0 à 109.6
+ Niveau d'eau         120 mesures · moyenne 2.6 · de 1.5 à 5.0
+
+ Détail des alertes :
+   • CO₂ : 5 alertes (pic 1258.1, seuil 1000.0)
+   • Particules PM2.5 : 4 alertes (pic 90.2, seuil 50.0)
+   • Température : 2 alertes (pic 59.8, seuil 40.0)
    • Niveau d'eau : 2 alertes (pic 5.0, seuil 4.0)
-   Capteurs les plus en alerte : PM25-0002 (4), TEMP-0006 (3), NOIS-0009 (3)
+   • Bruit : 1 alerte (pic 109.7, seuil 85.0)
+   Capteurs les plus en alerte : CO2-0007 (3), PM25-0008 (3), CO2-0001 (2)
 
-📊 Rapport SmartCity-Stream
-🕐 Période de 60 s · analyse en mode threads
+ Rapport SmartCity-Stream
+ Période de 60 s · analyse en mode threads
 
-⚠️ 711 mesures reçues, 22 alertes dont 17 critiques.
+ 712 mesures reçues, 26 alertes dont 13 critiques.
 
-🌫️ CO₂                  119 mesures · moyenne 742.6 · de 479.2 à 1635.0
-🔊 Bruit                118 mesures · moyenne 68.1 · de 51.9 à 132.0
-😷 Particules PM2.5     117 mesures · moyenne 30.9 · de 14.0 à 63.2
-🌡️ Température          120 mesures · moyenne 27.7 · de 18.1 à 67.0
-🚗 Trafic               119 mesures · moyenne 72.4 · de 31.6 à 188.7
-💧 Niveau d'eau         118 mesures · moyenne 2.7 · de 1.5 à 5.7
+ CO₂                  117 mesures · moyenne 747.4 · de 470.8 à 1474.4
+ Bruit                119 mesures · moyenne 67.2 · de 51.1 à 128.5
+ Particules PM2.5     119 mesures · moyenne 30.7 · de 14.0 à 77.5
+ Température          116 mesures · moyenne 27.9 · de 18.5 à 57.9
+ Trafic               121 mesures · moyenne 73.7 · de 31.0 à 196.5
+ Niveau d'eau         120 mesures · moyenne 2.6 · de 1.5 à 6.1
 
-🔴 Détail des alertes :
-   • Niveau d'eau : 6 alertes (pic 5.7, seuil 4.0)
-   • Bruit : 6 alertes (pic 132.0, seuil 85.0)
-   • CO₂ : 4 alertes (pic 1635.0, seuil 1000.0)
-   • Température : 2 alertes (pic 67.0, seuil 40.0)
-   • Trafic : 2 alertes (pic 188.7, seuil 120.0)
-   • Particules PM2.5 : 2 alertes (pic 63.2, seuil 50.0)
-   Capteurs les plus en alerte : NOIS-0003 (5), WATE-0011 (4), CO2-0007 (3)
+ Détail des alertes :
+   • Bruit : 7 alertes (pic 128.5, seuil 85.0)
+   • CO₂ : 5 alertes (pic 1474.4, seuil 1000.0)
+   • Particules PM2.5 : 5 alertes (pic 77.5, seuil 50.0)
+   • Niveau d'eau : 4 alertes (pic 6.1, seuil 4.0)
+   • Trafic : 3 alertes (pic 196.5, seuil 120.0)
+   • Température : 2 alertes (pic 57.9, seuil 40.0)
+   Capteurs les plus en alerte : CO2-0001 (4), NOIS-0003 (4), PM25-0008 (3)
 
-📊 Rapport SmartCity-Stream
-🕐 Période de 60 s · analyse en mode threads
+ Rapport SmartCity-Stream
+ Période de 60 s · analyse en mode threads
 
-⚠️ 713 mesures reçues, 23 alertes dont 14 critiques.
+ 721 mesures reçues, 25 alertes dont 14 critiques.
 
-🌫️ CO₂                  121 mesures · moyenne 712.3 · de 462.4 à 1652.4
-🔊 Bruit                119 mesures · moyenne 65.8 · de 51.1 à 137.5
-😷 Particules PM2.5     120 mesures · moyenne 30.6 · de 14.1 à 64.5
-🌡️ Température          118 mesures · moyenne 28.3 · de 18.0 à 52.6
-🚗 Trafic               118 mesures · moyenne 74.1 · de 30.4 à 165.1
-💧 Niveau d'eau         117 mesures · moyenne 2.6 · de 1.5 à 5.9
+ CO₂                  119 mesures · moyenne 742.7 · de 461.2 à 1772.3
+ Bruit                122 mesures · moyenne 66.5 · de 51.1 à 139.8
+ Particules PM2.5     118 mesures · moyenne 28.5 · de 14.1 à 57.2
+ Température          121 mesures · moyenne 29.1 · de 18.3 à 58.7
+ Trafic               121 mesures · moyenne 65.4 · de 32.2 à 133.4
+ Niveau d'eau         120 mesures · moyenne 2.5 · de 1.5 à 5.0
 
-🔴 Détail des alertes :
-   • Niveau d'eau : 7 alertes (pic 5.9, seuil 4.0)
-   • Trafic : 5 alertes (pic 165.1, seuil 120.0)
-   • Température : 3 alertes (pic 52.6, seuil 40.0)
-   • Particules PM2.5 : 3 alertes (pic 64.5, seuil 50.0)
-   • CO₂ : 3 alertes (pic 1652.4, seuil 1000.0)
-   • Bruit : 2 alertes (pic 137.5, seuil 85.0)
-   Capteurs les plus en alerte : TRAF-0010 (5), WATE-0005 (5), NOIS-0003 (2)
+ Détail des alertes :
+   • CO₂ : 10 alertes (pic 1772.3, seuil 1000.0)
+   • Température : 6 alertes (pic 58.7, seuil 40.0)
+   • Niveau d'eau : 4 alertes (pic 5.0, seuil 4.0)
+   • Bruit : 3 alertes (pic 139.8, seuil 85.0)
+   • Trafic : 1 alerte (pic 133.4, seuil 120.0)
+   • Particules PM2.5 : 1 alerte (pic 57.2, seuil 50.0)
+   Capteurs les plus en alerte : CO2-0001 (7), TEMP-0006 (4), CO2-0007 (3)
 
-📊 Rapport SmartCity-Stream
-🕐 Période de 60 s · analyse en mode threads
+ Rapport SmartCity-Stream
+ Période de 60 s · analyse en mode threads
 
-⚠️ 707 mesures reçues, 24 alertes dont 10 critiques.
+ 629 mesures reçues, 17 alertes dont 9 critiques.
 
-🌫️ CO₂                  119 mesures · moyenne 700.1 · de 461.2 à 1589.9
-🔊 Bruit                116 mesures · moyenne 67.9 · de 51.0 à 119.2
-😷 Particules PM2.5     120 mesures · moyenne 31.2 · de 14.1 à 91.2
-🌡️ Température          117 mesures · moyenne 27.9 · de 18.2 à 52.2
-🚗 Trafic               117 mesures · moyenne 71.6 · de 30.2 à 204.6
-💧 Niveau d'eau         118 mesures · moyenne 2.6 · de 1.5 à 6.1
+ CO₂                  104 mesures · moyenne 730.7 · de 466.0 à 1525.6
+ Bruit                105 mesures · moyenne 66.2 · de 51.2 à 137.7
+ Particules PM2.5     107 mesures · moyenne 30.7 · de 14.2 à 69.1
+ Température          104 mesures · moyenne 29.3 · de 18.8 à 40.0
+ Trafic               104 mesures · moyenne 76.1 · de 31.4 à 157.0
+ Niveau d'eau         105 mesures · moyenne 2.6 · de 1.5 à 5.0
 
-🔴 Détail des alertes :
-   • Bruit : 6 alertes (pic 119.2, seuil 85.0)
-   • Niveau d'eau : 5 alertes (pic 6.1, seuil 4.0)
-   • Particules PM2.5 : 4 alertes (pic 91.2, seuil 50.0)
-   • Température : 4 alertes (pic 52.2, seuil 40.0)
-   • Trafic : 3 alertes (pic 204.6, seuil 120.0)
-   • CO₂ : 2 alertes (pic 1589.9, seuil 1000.0)
-   Capteurs les plus en alerte : NOIS-0003 (4), PM25-0008 (3), TEMP-0006 (3)
+ Détail des alertes :
+   • Trafic : 4 alertes (pic 157.0, seuil 120.0)
+   • CO₂ : 4 alertes (pic 1525.6, seuil 1000.0)
+   • Particules PM2.5 : 3 alertes (pic 69.1, seuil 50.0)
+   • Bruit : 3 alertes (pic 137.7, seuil 85.0)
+   • Niveau d'eau : 2 alertes (pic 5.0, seuil 4.0)
+   • Température : 1 alerte (pic 40.0, seuil 40.0)
+   Capteurs les plus en alerte : PM25-0002 (3), TRAF-0010 (3), CO2-0001 (3)
 
-📊 Rapport SmartCity-Stream
-🕐 Période de 60 s · analyse en mode threads
+ Rapport SmartCity-Stream
+ Période de 60 s · analyse en mode threads
 
-⚠️ 715 mesures reçues, 18 alertes dont 10 critiques.
+ 706 mesures reçues, 19 alertes dont 11 critiques.
 
-🌫️ CO₂                  118 mesures · moyenne 712.7 · de 462.4 à 1119.4
-🔊 Bruit                117 mesures · moyenne 66.6 · de 51.2 à 115.7
-😷 Particules PM2.5     121 mesures · moyenne 32.1 · de 14.2 à 77.2
-🌡️ Température          118 mesures · moyenne 30.5 · de 18.1 à 61.9
-🚗 Trafic               121 mesures · moyenne 74.3 · de 30.2 à 192.9
-💧 Niveau d'eau         120 mesures · moyenne 2.6 · de 1.5 à 5.2
+ CO₂                  119 mesures · moyenne 718.7 · de 461.2 à 1395.6
+ Bruit                116 mesures · moyenne 67.4 · de 51.1 à 140.3
+ Particules PM2.5     118 mesures · moyenne 29.9 · de 14.0 à 83.3
+ Température          117 mesures · moyenne 29.1 · de 18.0 à 66.0
+ Trafic               118 mesures · moyenne 70.5 · de 30.0 à 137.6
+ Niveau d'eau         118 mesures · moyenne 2.5 · de 1.5 à 5.1
 
-🔴 Détail des alertes :
-   • Température : 6 alertes (pic 61.9, seuil 40.0)
-   • Bruit : 3 alertes (pic 115.7, seuil 85.0)
-   • Niveau d'eau : 3 alertes (pic 5.2, seuil 4.0)
-   • Trafic : 2 alertes (pic 192.9, seuil 120.0)
-   • CO₂ : 2 alertes (pic 1119.4, seuil 1000.0)
-   • Particules PM2.5 : 2 alertes (pic 77.2, seuil 50.0)
-   Capteurs les plus en alerte : TEMP-0006 (5), NOIS-0003 (2), CO2-0001 (2)
+ Détail des alertes :
+   • CO₂ : 5 alertes (pic 1395.6, seuil 1000.0)
+   • Température : 4 alertes (pic 66.0, seuil 40.0)
+   • Bruit : 4 alertes (pic 140.3, seuil 85.0)
+   • Particules PM2.5 : 3 alertes (pic 83.3, seuil 50.0)
+   • Niveau d'eau : 2 alertes (pic 5.1, seuil 4.0)
+   • Trafic : 1 alerte (pic 137.6, seuil 120.0)
+   Capteurs les plus en alerte : CO2-0007 (4), TEMP-0000 (3), WATE-0011 (2)
 
-📊 Rapport SmartCity-Stream
-🕐 Période de 60 s · analyse en mode threads
+ Rapport SmartCity-Stream
+ Période de 60 s · analyse en mode threads
 
-⚠️ 710 mesures reçues, 29 alertes dont 17 critiques.
+ 709 mesures reçues, 37 alertes dont 21 critiques.
 
-🌫️ CO₂                  119 mesures · moyenne 731.6 · de 461.2 à 1765.3
-🔊 Bruit                120 mesures · moyenne 66.3 · de 51.0 à 128.2
-😷 Particules PM2.5     118 mesures · moyenne 32.0 · de 14.0 à 76.2
-🌡️ Température          116 mesures · moyenne 28.7 · de 18.0 à 70.6
-🚗 Trafic               118 mesures · moyenne 76.9 · de 30.0 à 210.4
-💧 Niveau d'eau         119 mesures · moyenne 2.6 · de 1.5 à 5.6
+ CO₂                  117 mesures · moyenne 736.0 · de 460.0 à 1380.1
+ Bruit                119 mesures · moyenne 71.1 · de 51.3 à 156.4
+ Particules PM2.5     117 mesures · moyenne 32.3 · de 14.5 à 69.3
+ Température          119 mesures · moyenne 29.4 · de 18.1 à 58.3
+ Trafic               120 mesures · moyenne 74.7 · de 30.0 à 160.6
+ Niveau d'eau         117 mesures · moyenne 2.6 · de 1.5 à 5.9
 
-🔴 Détail des alertes :
-   • Trafic : 7 alertes (pic 210.4, seuil 120.0)
-   • CO₂ : 6 alertes (pic 1765.3, seuil 1000.0)
-   • Particules PM2.5 : 6 alertes (pic 76.2, seuil 50.0)
+ Détail des alertes :
+   • Bruit : 12 alertes (pic 156.4, seuil 85.0)
+   • CO₂ : 9 alertes (pic 1380.1, seuil 1000.0)
+   • Température : 5 alertes (pic 58.3, seuil 40.0)
+   • Niveau d'eau : 5 alertes (pic 5.9, seuil 4.0)
+   • Trafic : 3 alertes (pic 160.6, seuil 120.0)
+   • Particules PM2.5 : 3 alertes (pic 69.3, seuil 50.0)
+   Capteurs les plus en alerte : NOIS-0009 (8), CO2-0001 (6), TEMP-0006 (4)
+
+ Rapport SmartCity-Stream
+ Période de 60 s · analyse en mode threads
+
+ 721 mesures reçues, 34 alertes dont 18 critiques.
+
+ CO₂                  119 mesures · moyenne 728.7 · de 462.4 à 1512.9
+ Bruit                122 mesures · moyenne 69.1 · de 51.8 à 117.8
+ Particules PM2.5     118 mesures · moyenne 31.6 · de 14.6 à 67.3
+ Température          121 mesures · moyenne 29.7 · de 18.2 à 67.6
+ Trafic               122 mesures · moyenne 76.1 · de 30.0 à 175.8
+ Niveau d'eau         119 mesures · moyenne 2.6 · de 1.5 à 6.0
+
+ Détail des alertes :
+   • Bruit : 10 alertes (pic 117.8, seuil 85.0)
+   • CO₂ : 7 alertes (pic 1512.9, seuil 1000.0)
+   • Température : 5 alertes (pic 67.6, seuil 40.0)
+   • Particules PM2.5 : 5 alertes (pic 67.3, seuil 50.0)
+   • Niveau d'eau : 4 alertes (pic 6.0, seuil 4.0)
+   • Trafic : 3 alertes (pic 175.8, seuil 120.0)
+   Capteurs les plus en alerte : NOIS-0009 (6), CO2-0007 (4), NOIS-0003 (4)
+
+ Rapport SmartCity-Stream
+ Période de 60 s · analyse en mode threads
+
+ 704 mesures reçues, 22 alertes dont 7 critiques.
+
+ CO₂                  115 mesures · moyenne 716.3 · de 462.4 à 1454.5
+ Bruit                118 mesures · moyenne 66.4 · de 51.1 à 126.7
+ Particules PM2.5     119 mesures · moyenne 31.0 · de 14.2 à 78.6
+ Température          114 mesures · moyenne 27.6 · de 18.1 à 45.0
+ Trafic               120 mesures · moyenne 77.4 · de 30.0 à 187.3
+ Niveau d'eau         118 mesures · moyenne 2.7 · de 1.5 à 5.0
+
+ Détail des alertes :
+   • CO₂ : 5 alertes (pic 1454.5, seuil 1000.0)
+   • Trafic : 5 alertes (pic 187.3, seuil 120.0)
+   • Bruit : 4 alertes (pic 126.7, seuil 85.0)
+   • Niveau d'eau : 4 alertes (pic 5.0, seuil 4.0)
+   • Température : 2 alertes (pic 45.0, seuil 40.0)
+   • Particules PM2.5 : 2 alertes (pic 78.6, seuil 50.0)
+   Capteurs les plus en alerte : CO2-0001 (3), TRAF-0004 (3), NOIS-0009 (3)
+
+ Rapport SmartCity-Stream
+ Période de 60 s · analyse en mode threads
+
+ 719 mesures reçues, 24 alertes dont 11 critiques.
+
+ CO₂                  119 mesures · moyenne 727.0 · de 460.0 à 1488.6
+ Bruit                120 mesures · moyenne 67.0 · de 51.4 à 143.4
+ Particules PM2.5     121 mesures · moyenne 30.5 · de 14.7 à 58.6
+ Température          120 mesures · moyenne 30.5 · de 18.6 à 60.6
+ Trafic               120 mesures · moyenne 74.7 · de 31.0 à 167.9
+ Niveau d'eau         119 mesures · moyenne 2.7 · de 1.5 à 5.6
+
+ Détail des alertes :
+   • Température : 7 alertes (pic 60.6, seuil 40.0)
+   • CO₂ : 6 alertes (pic 1488.6, seuil 1000.0)
    • Niveau d'eau : 4 alertes (pic 5.6, seuil 4.0)
-   • Bruit : 3 alertes (pic 128.2, seuil 85.0)
-   • Température : 3 alertes (pic 70.6, seuil 40.0)
-   Capteurs les plus en alerte : CO2-0001 (5), TRAF-0010 (4), PM25-0002 (3)
+   • Bruit : 4 alertes (pic 143.4, seuil 85.0)
+   • Trafic : 2 alertes (pic 167.9, seuil 120.0)
+   • Particules PM2.5 : 1 alerte (pic 58.6, seuil 50.0)
+   Capteurs les plus en alerte : TEMP-0006 (5), CO2-0007 (3), CO2-0001 (3)
 
-📊 Rapport SmartCity-Stream
-🕐 Période de 60 s · analyse en mode threads
+ Rapport SmartCity-Stream
+ Période de 60 s · analyse en mode threads
 
-⚠️ 719 mesures reçues, 17 alertes dont 12 critiques.
+ 724 mesures reçues, 29 alertes dont 17 critiques.
 
-🌫️ CO₂                  119 mesures · moyenne 708.0 · de 463.6 à 1781.6
-🔊 Bruit                121 mesures · moyenne 68.5 · de 51.0 à 152.5
-😷 Particules PM2.5     119 mesures · moyenne 29.7 · de 14.1 à 55.0
-🌡️ Température          121 mesures · moyenne 29.6 · de 18.1 à 64.3
-🚗 Trafic               120 mesures · moyenne 71.8 · de 30.2 à 143.2
-💧 Niveau d'eau         119 mesures · moyenne 2.6 · de 1.5 à 6.2
+ CO₂                  123 mesures · moyenne 718.9 · de 461.2 à 1665.6
+ Bruit                119 mesures · moyenne 68.7 · de 51.1 à 141.3
+ Particules PM2.5     120 mesures · moyenne 30.3 · de 14.0 à 88.3
+ Température          122 mesures · moyenne 28.7 · de 18.0 à 64.7
+ Trafic               120 mesures · moyenne 70.4 · de 30.2 à 163.5
+ Niveau d'eau         120 mesures · moyenne 2.6 · de 1.5 à 5.1
 
-🔴 Détail des alertes :
-   • Bruit : 6 alertes (pic 152.5, seuil 85.0)
-   • Température : 4 alertes (pic 64.3, seuil 40.0)
-   • Niveau d'eau : 3 alertes (pic 6.2, seuil 4.0)
-   • CO₂ : 2 alertes (pic 1781.6, seuil 1000.0)
-   • Trafic : 1 alerte (pic 143.2, seuil 120.0)
-   • Particules PM2.5 : 1 alerte (pic 55.0, seuil 50.0)
-   Capteurs les plus en alerte : NOIS-0003 (5), TEMP-0000 (2), CO2-0007 (2)
+ Détail des alertes :
+   • CO₂ : 7 alertes (pic 1665.6, seuil 1000.0)
+   • Bruit : 6 alertes (pic 141.3, seuil 85.0)
+   • Particules PM2.5 : 5 alertes (pic 88.3, seuil 50.0)
+   • Niveau d'eau : 4 alertes (pic 5.1, seuil 4.0)
+   • Température : 4 alertes (pic 64.7, seuil 40.0)
+   • Trafic : 3 alertes (pic 163.5, seuil 120.0)
+   Capteurs les plus en alerte : CO2-0007 (5), WATE-0011 (4), NOIS-0003 (4)
 
-📊 Rapport SmartCity-Stream
-🕐 Période de 60 s · analyse en mode threads
+ Rapport SmartCity-Stream
+ Période de 60 s · analyse en mode threads
 
-⚠️ 710 mesures reçues, 25 alertes dont 17 critiques.
+ 717 mesures reçues, 24 alertes dont 10 critiques.
 
-🌫️ CO₂                  119 mesures · moyenne 738.6 · de 462.4 à 1588.5
-🔊 Bruit                118 mesures · moyenne 66.4 · de 51.1 à 133.8
-😷 Particules PM2.5     118 mesures · moyenne 30.6 · de 14.2 à 53.4
-🌡️ Température          119 mesures · moyenne 29.7 · de 18.2 à 63.8
-🚗 Trafic               118 mesures · moyenne 72.6 · de 30.2 à 138.6
-💧 Niveau d'eau         118 mesures · moyenne 2.8 · de 1.6 à 6.0
+ CO₂                  120 mesures · moyenne 736.2 · de 460.0 à 1559.7
+ Bruit                119 mesures · moyenne 68.0 · de 51.3 à 136.8
+ Particules PM2.5     119 mesures · moyenne 30.1 · de 14.1 à 63.6
+ Température          119 mesures · moyenne 28.4 · de 18.0 à 56.0
+ Trafic               119 mesures · moyenne 70.8 · de 30.0 à 170.9
+ Niveau d'eau         121 mesures · moyenne 2.7 · de 1.5 à 6.9
 
-🔴 Détail des alertes :
-   • Niveau d'eau : 7 alertes (pic 6.0, seuil 4.0)
-   • Température : 6 alertes (pic 63.8, seuil 40.0)
-   • Bruit : 5 alertes (pic 133.8, seuil 85.0)
-   • CO₂ : 4 alertes (pic 1588.5, seuil 1000.0)
-   • Trafic : 2 alertes (pic 138.6, seuil 120.0)
-   • Particules PM2.5 : 1 alerte (pic 53.4, seuil 50.0)
-   Capteurs les plus en alerte : WATE-0005 (6), CO2-0007 (3), TEMP-0006 (3)
-
-📊 Rapport SmartCity-Stream
-🕐 Période de 60 s · analyse en mode threads
-
-⚠️ 573 mesures reçues, 16 alertes dont 8 critiques.
-
-🌫️ CO₂                   97 mesures · moyenne 700.7 · de 461.2 à 1250.4
-🔊 Bruit                 95 mesures · moyenne 67.6 · de 51.0 à 135.3
-😷 Particules PM2.5      97 mesures · moyenne 30.9 · de 14.2 à 81.8
-🌡️ Température           94 mesures · moyenne 28.1 · de 18.1 à 61.0
-🚗 Trafic                96 mesures · moyenne 68.9 · de 30.0 à 196.2
-💧 Niveau d'eau          94 mesures · moyenne 2.6 · de 1.5 à 4.5
-
-🔴 Détail des alertes :
-   • Bruit : 4 alertes (pic 135.3, seuil 85.0)
-   • Température : 3 alertes (pic 61.0, seuil 40.0)
-   • Niveau d'eau : 3 alertes (pic 4.5, seuil 4.0)
-   • CO₂ : 2 alertes (pic 1250.4, seuil 1000.0)
-   • Trafic : 2 alertes (pic 196.2, seuil 120.0)
-   • Particules PM2.5 : 2 alertes (pic 81.8, seuil 50.0)
-   Capteurs les plus en alerte : NOIS-0009 (3), CO2-0001 (2), TEMP-0000 (2)
-
-📊 Rapport SmartCity-Stream
-🕐 Période de 60 s · analyse en mode threads
-
-⚠️ 721 mesures reçues, 23 alertes dont 12 critiques.
-
-🌫️ CO₂                  118 mesures · moyenne 724.8 · de 460.0 à 1541.0
-🔊 Bruit                121 mesures · moyenne 66.5 · de 51.8 à 126.7
-😷 Particules PM2.5     119 mesures · moyenne 30.5 · de 14.0 à 58.2
-🌡️ Température          120 mesures · moyenne 28.7 · de 18.0 à 65.2
-🚗 Trafic               122 mesures · moyenne 69.7 · de 30.8 à 126.0
-💧 Niveau d'eau         121 mesures · moyenne 2.8 · de 1.5 à 6.8
-
-🔴 Détail des alertes :
-   • Température : 6 alertes (pic 65.2, seuil 40.0)
-   • Niveau d'eau : 6 alertes (pic 6.8, seuil 4.0)
-   • Bruit : 5 alertes (pic 126.7, seuil 85.0)
-   • CO₂ : 4 alertes (pic 1541.0, seuil 1000.0)
-   • Particules PM2.5 : 1 alerte (pic 58.2, seuil 50.0)
-   • Trafic : 1 alerte (pic 126.0, seuil 120.0)
-   Capteurs les plus en alerte : TEMP-0006 (3), TEMP-0000 (3), NOIS-0009 (3)
-
-📊 Rapport SmartCity-Stream
-🕐 Période de 60 s · analyse en mode threads
-
-⚠️ 724 mesures reçues, 17 alertes dont 6 critiques.
-
-🌫️ CO₂                  122 mesures · moyenne 711.7 · de 463.6 à 1477.6
-🔊 Bruit                123 mesures · moyenne 65.6 · de 51.1 à 142.0
-😷 Particules PM2.5     119 mesures · moyenne 31.6 · de 14.2 à 76.9
-🌡️ Température          121 mesures · moyenne 29.0 · de 18.2 à 44.2
-🚗 Trafic               120 mesures · moyenne 68.6 · de 30.4 à 146.6
-💧 Niveau d'eau         119 mesures · moyenne 2.5 · de 1.5 à 4.5
-
-🔴 Détail des alertes :
-   • Particules PM2.5 : 4 alertes (pic 76.9, seuil 50.0)
-   • CO₂ : 4 alertes (pic 1477.6, seuil 1000.0)
-   • Niveau d'eau : 3 alertes (pic 4.5, seuil 4.0)
-   • Température : 3 alertes (pic 44.2, seuil 40.0)
-   • Bruit : 2 alertes (pic 142.0, seuil 85.0)
-   • Trafic : 1 alerte (pic 146.6, seuil 120.0)
-   Capteurs les plus en alerte : PM25-0008 (3), WATE-0011 (2), TEMP-0000 (2)
-
-📊 Rapport SmartCity-Stream
-🕐 Période de 60 s · analyse en mode threads
-
-⚠️ 715 mesures reçues, 23 alertes dont 12 critiques.
-
-🌫️ CO₂                  118 mesures · moyenne 696.4 · de 460.0 à 1348.5
-🔊 Bruit                119 mesures · moyenne 68.0 · de 51.1 à 138.6
-😷 Particules PM2.5     121 mesures · moyenne 30.9 · de 14.1 à 66.0
-🌡️ Température          116 mesures · moyenne 28.4 · de 18.1 à 58.4
-🚗 Trafic               120 mesures · moyenne 75.0 · de 30.2 à 198.7
-💧 Niveau d'eau         121 mesures · moyenne 2.7 · de 1.5 à 5.7
-
-🔴 Détail des alertes :
-   • Bruit : 6 alertes (pic 138.6, seuil 85.0)
-   • Niveau d'eau : 6 alertes (pic 5.7, seuil 4.0)
-   • CO₂ : 4 alertes (pic 1348.5, seuil 1000.0)
-   • Température : 3 alertes (pic 58.4, seuil 40.0)
-   • Particules PM2.5 : 2 alertes (pic 66.0, seuil 50.0)
-   • Trafic : 2 alertes (pic 198.7, seuil 120.0)
-   Capteurs les plus en alerte : NOIS-0003 (4), WATE-0011 (4), TEMP-0000 (2)
-
-📊 Rapport SmartCity-Stream
-🕐 Période de 60 s · analyse en mode threads
-
-⚠️ 720 mesures reçues, 20 alertes dont 10 critiques.
-
-🌫️ CO₂                  121 mesures · moyenne 697.4 · de 463.6 à 1459.2
-🔊 Bruit                116 mesures · moyenne 66.3 · de 51.1 à 117.2
-😷 Particules PM2.5     121 mesures · moyenne 31.2 · de 14.2 à 85.9
-🌡️ Température          121 mesures · moyenne 28.6 · de 18.0 à 57.9
-🚗 Trafic               118 mesures · moyenne 71.7 · de 31.0 à 177.3
-💧 Niveau d'eau         123 mesures · moyenne 2.6 · de 1.5 à 4.9
-
-🔴 Détail des alertes :
-   • Trafic : 5 alertes (pic 177.3, seuil 120.0)
-   • Bruit : 5 alertes (pic 117.2, seuil 85.0)
-   • CO₂ : 3 alertes (pic 1459.2, seuil 1000.0)
-   • Température : 3 alertes (pic 57.9, seuil 40.0)
-   • Niveau d'eau : 2 alertes (pic 4.9, seuil 4.0)
-   • Particules PM2.5 : 2 alertes (pic 85.9, seuil 50.0)
-   Capteurs les plus en alerte : TRAF-0004 (5), NOIS-0009 (5), WATE-0005 (2)
-
-📊 Rapport SmartCity-Stream
-🕐 Période de 60 s · analyse en mode threads
-
-⚠️ 704 mesures reçues, 27 alertes dont 20 critiques.
-
-🌫️ CO₂                  120 mesures · moyenne 737.0 · de 475.6 à 1849.1
-🔊 Bruit                119 mesures · moyenne 67.9 · de 52.0 à 147.1
-😷 Particules PM2.5     116 mesures · moyenne 31.5 · de 15.1 à 79.8
-🌡️ Température          118 mesures · moyenne 29.2 · de 18.0 à 63.5
-🚗 Trafic               117 mesures · moyenne 72.4 · de 30.6 à 208.7
-💧 Niveau d'eau         114 mesures · moyenne 2.7 · de 1.5 à 6.1
-
-🔴 Détail des alertes :
-   • Bruit : 7 alertes (pic 147.1, seuil 85.0)
-   • CO₂ : 5 alertes (pic 1849.1, seuil 1000.0)
-   • Niveau d'eau : 5 alertes (pic 6.1, seuil 4.0)
-   • Température : 4 alertes (pic 63.5, seuil 40.0)
-   • Trafic : 3 alertes (pic 208.7, seuil 120.0)
-   • Particules PM2.5 : 3 alertes (pic 79.8, seuil 50.0)
-   Capteurs les plus en alerte : NOIS-0003 (4), WATE-0011 (4), CO2-0007 (3)
-
-📊 Rapport SmartCity-Stream
-🕐 Période de 60 s · analyse en mode threads
-
-⚠️ 726 mesures reçues, 21 alertes dont 8 critiques.
-
-🌫️ CO₂                  120 mesures · moyenne 709.8 · de 462.4 à 1328.6
-🔊 Bruit                122 mesures · moyenne 67.4 · de 51.7 à 144.4
-😷 Particules PM2.5     122 mesures · moyenne 30.5 · de 14.2 à 70.3
-🌡️ Température          120 mesures · moyenne 28.4 · de 18.1 à 54.3
-🚗 Trafic               121 mesures · moyenne 69.5 · de 30.2 à 159.1
-💧 Niveau d'eau         121 mesures · moyenne 2.6 · de 1.5 à 6.0
-
-🔴 Détail des alertes :
-   • Bruit : 7 alertes (pic 144.4, seuil 85.0)
-   • CO₂ : 5 alertes (pic 1328.6, seuil 1000.0)
-   • Température : 3 alertes (pic 54.3, seuil 40.0)
-   • Niveau d'eau : 3 alertes (pic 6.0, seuil 4.0)
-   • Trafic : 2 alertes (pic 159.1, seuil 120.0)
-   • Particules PM2.5 : 1 alerte (pic 70.3, seuil 50.0)
-   Capteurs les plus en alerte : NOIS-0003 (5), TEMP-0006 (3), CO2-0007 (3)
-
-📊 Rapport SmartCity-Stream
-🕐 Période de 60 s · analyse en mode threads
-
-⚠️ 708 mesures reçues, 24 alertes dont 15 critiques.
-
-🌫️ CO₂                  118 mesures · moyenne 715.7 · de 466.0 à 1547.5
-🔊 Bruit                117 mesures · moyenne 68.1 · de 51.1 à 131.1
-😷 Particules PM2.5     119 mesures · moyenne 30.4 · de 14.2 à 71.1
-🌡️ Température          117 mesures · moyenne 28.7 · de 18.1 à 45.5
-🚗 Trafic               119 mesures · moyenne 71.4 · de 30.0 à 183.9
-💧 Niveau d'eau         118 mesures · moyenne 2.5 · de 1.5 à 5.2
-
-🔴 Détail des alertes :
-   • Bruit : 7 alertes (pic 131.1, seuil 85.0)
-   • CO₂ : 6 alertes (pic 1547.5, seuil 1000.0)
-   • Trafic : 3 alertes (pic 183.9, seuil 120.0)
-   • Niveau d'eau : 3 alertes (pic 5.2, seuil 4.0)
-   • Particules PM2.5 : 3 alertes (pic 71.1, seuil 50.0)
-   • Température : 2 alertes (pic 45.5, seuil 40.0)
-   Capteurs les plus en alerte : CO2-0007 (4), NOIS-0003 (4), NOIS-0009 (3)
-
-📊 Rapport SmartCity-Stream
-🕐 Période de 60 s · analyse en mode threads
-
-⚠️ 715 mesures reçues, 21 alertes dont 17 critiques.
-
-🌫️ CO₂                  120 mesures · moyenne 731.6 · de 463.6 à 1631.2
-🔊 Bruit                119 mesures · moyenne 66.2 · de 51.1 à 141.1
-😷 Particules PM2.5     117 mesures · moyenne 31.7 · de 14.2 à 71.5
-🌡️ Température          120 mesures · moyenne 27.5 · de 18.3 à 65.9
-🚗 Trafic               121 mesures · moyenne 78.6 · de 32.6 à 173.1
-💧 Niveau d'eau         118 mesures · moyenne 2.5 · de 1.5 à 5.6
-
-🔴 Détail des alertes :
-   • Trafic : 6 alertes (pic 173.1, seuil 120.0)
-   • CO₂ : 4 alertes (pic 1631.2, seuil 1000.0)
-   • Niveau d'eau : 4 alertes (pic 5.6, seuil 4.0)
-   • Bruit : 3 alertes (pic 141.1, seuil 85.0)
-   • Température : 2 alertes (pic 65.9, seuil 40.0)
-   • Particules PM2.5 : 2 alertes (pic 71.5, seuil 50.0)
-   Capteurs les plus en alerte : TRAF-0004 (5), CO2-0007 (3), NOIS-0009 (2)
-
-📊 Rapport SmartCity-Stream
-🕐 Période de 2656 s · analyse en mode processes
-
-⚠️ 28706 mesures reçues, 1011 alertes dont 535 critiques.
-
-🌫️ CO₂                 5177 mesures · moyenne 729.9 · de 460.0 à 1849.4
-🔊 Bruit               4576 mesures · moyenne 66.9 · de 51.0 à 157.4
-😷 Particules PM2.5    4593 mesures · moyenne 31.2 · de 14.0 à 88.8
-🌡️ Température         5169 mesures · moyenne 28.9 · de 18.0 à 71.8
-🚗 Trafic              4602 mesures · moyenne 72.4 · de 30.0 à 207.4
-💧 Niveau d'eau        4589 mesures · moyenne 2.6 · de 1.5 à 6.9
-
-🔴 Détail des alertes :
-   • CO₂ : 225 alertes (pic 1849.4, seuil 1000.0)
-   • Bruit : 202 alertes (pic 157.4, seuil 85.0)
-   • Température : 197 alertes (pic 71.8, seuil 40.0)
-   • Particules PM2.5 : 134 alertes (pic 88.8, seuil 50.0)
-   • Niveau d'eau : 127 alertes (pic 6.9, seuil 4.0)
-   • Trafic : 126 alertes (pic 207.4, seuil 120.0)
-   Capteurs les plus en alerte : NOIS-0027 (33), CO2-0001 (32), CO2-0037 (30)
+ Détail des alertes :
+   • Niveau d'eau : 6 alertes (pic 6.9, seuil 4.0)
+   • Bruit : 6 alertes (pic 136.8, seuil 85.0)
+   • Température : 4 alertes (pic 56.0, seuil 40.0)
+   • Trafic : 4 alertes (pic 170.9, seuil 120.0)
+   • CO₂ : 2 alertes (pic 1559.7, seuil 1000.0)
+   • Particules PM2.5 : 2 alertes (pic 63.6, seuil 50.0)
+   Capteurs les plus en alerte : NOIS-0003 (4), TEMP-0000 (3), TRAF-0010 (3)
 

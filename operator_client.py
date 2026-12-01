@@ -1,4 +1,3 @@
-
 import socket
 import threading
 
@@ -12,7 +11,7 @@ stop = False
 def show(rep):
     d = rep.data
     if rep.kind == "alert":
-        print(f"\n>>> ATTENTION ALERTE : {d}")
+        print(f"\n>>> ALERTE CRITIQUE : {d}")
     elif rep.kind == "report":
         print(f"\n>>> RAPPORT PÉRIODIQUE\n{d}")
     elif rep.kind == "analysis":
@@ -54,8 +53,8 @@ def main():
     sock.connect((config.HOST, config.TCP_PORT))
     t = threading.Thread(target=receiver, args=(sock,), daemon=True)
     t.start()
-    send_msg(sock, Requete("SUBSCRIBE"))
     print("Commandes : stats | alerts [n] | last [n] | report | analysis | metrics | ping | quit")
+    print("Les alertes critiques s'affichent automatiquement.")
     print(f"(Si {config.MAX_OPERATORS} opérateurs sont déjà connectés, patientez.)")
     try:
         while not stop:
@@ -65,7 +64,7 @@ def main():
             arg = int(parts[1]) if len(parts) > 1 and parts[1].isdigit() else 10
             send_msg(sock, Requete(parts[0], arg))
             if parts[0].lower() == "quit":
-                t.join()                   
+                t.join()
                 break
     except (EOFError, KeyboardInterrupt, OSError):
         pass

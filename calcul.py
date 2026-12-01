@@ -1,7 +1,6 @@
 import config
 import models
 def heavy_compute(x, work):
-    """Simule un calcul coûteux par mesure."""
     acc = x
     for i in range(work):
         acc = (acc * acc + i) ** 0.5

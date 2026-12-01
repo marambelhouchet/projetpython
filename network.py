@@ -5,7 +5,6 @@ import config
 import models
 from net_utils import recv_msg, send_msg
 def udp_loop(state, inq):
-    """Reçoit les mesures des capteurs et les met dans la file inq."""
     sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
     sock.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
     sock.bind((config.HOST, config.UDP_PORT))
@@ -29,9 +28,11 @@ def udp_loop(state, inq):
 
 
 def notifier_loop(notifyq, subs, subs_lock):
-    """Envoie alertes, rapports et analyses à tous les opérateurs abonnés."""
     while True:
         kind, data = notifyq.get()
+
+        if kind == "alert" and data.niveau != "CRITIQUE":
+            continue                      
 
         with subs_lock:
             cibles = list(subs.items())
@@ -45,7 +46,7 @@ def notifier_loop(notifyq, subs, subs_lock):
                     subs.pop(conn, None)
 
 
-def dialoguer(conn, addr, state, subs, subs_lock, lock):
+def dialoguer(conn, addr, state, lock):
     """Lit les commandes d'un opérateur et lui répond."""
     while not state.stop:
         req = recv_msg(conn)
@@ -60,12 +61,7 @@ def dialoguer(conn, addr, state, subs, subs_lock, lock):
                 send_msg(conn, models.Reponse(True, "bye"))
             break
 
-        if cmd == "SUBSCRIBE":
-            with subs_lock:
-                subs[conn] = lock
-            ok, data = True, "abonné aux alertes, rapports et analyses IA"
-        else:
-            ok, data = state.answer(cmd, req.arg)
+        ok, data = state.answer(cmd, req.arg)
 
         state.log(f"{addr} -> {cmd}")
         with lock:
@@ -74,13 +70,15 @@ def dialoguer(conn, addr, state, subs, subs_lock, lock):
 
 def handle_operator(conn, addr, state, subs, subs_lock, sem):
     """Un thread par opérateur. Le sémaphore limite le nombre d'opérateurs servis."""
-    lock = threading.Lock()         
-    with sem:                       
+    lock = threading.Lock()
+    with sem:
         state.log(f"opérateur connecté {addr}")
         try:
-            dialoguer(conn, addr, state, subs, subs_lock, lock)
+            with subs_lock:
+                subs[conn] = lock         
+            dialoguer(conn, addr, state, lock)
         except OSError:
-            pass                    
+            pass
         except Exception as e:
             state.log(f"erreur opérateur {addr}: {e}")
         finally:

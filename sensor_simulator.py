@@ -23,9 +23,9 @@ class Capteur(threading.Thread):
         while True:
             v = moyenne + variation * random.randrange(-200, 201) / 100
             if random.randrange(100) < config.SPIKE_PERCENT:
-                v = v * random.randrange(140, 201) / 100       # pic anormal
+                v = v * random.randrange(140, 201) / 100      
             r = RapportCapteur(self.sid, self.typ, round(max(v, 0.0), 2))
-            self.sock.sendto(pickle.dumps(r), addr)             # UDP : pas de connexion, pas de garantie
+            self.sock.sendto(pickle.dumps(r), addr)             
             time.sleep(config.SENSOR_INTERVAL * random.randrange(80, 121) / 100)
 
 
